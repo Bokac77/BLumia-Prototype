@@ -1,9 +1,6 @@
 site.title("BLumia Cloud v1")
 theme.color("#007aff")
 
-# ใส่ URL ที่ได้จาก Google App Script ของคุณ
-cloud.api("https://script.google.com/macros/s/AKfycbwSF2hEOPiXYt-hgtc_evita50luLWYwextTlTK4bhnsA2d7ZeruICte0-A_EitIIQDHA/exec")
-
 app.auth_system()
 
 web.card("https://images.unsplash.com/photo-1451187580459-43490279c0fa", "Secret Cloud Data", "ข้อมูลนี้ดึงมาจาก Cloud ของคุณ")
